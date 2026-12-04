@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/iammadhu123/LEETCODE/tree/main/0020-valid-parentheses/) | Easy |
+| [0022-generate-parentheses](https://github.com/iammadhu123/LEETCODE/tree/main/0022-generate-parentheses/) | Medium |
 | [0049-group-anagrams](https://github.com/iammadhu123/LEETCODE/tree/master/0049-group-anagrams) |
 | [0678-valid-parenthesis-string](https://github.com/iammadhu123/LEETCODE/tree/main/0678-valid-parenthesis-string/) | Medium |
 ## Sorting
@@ -63,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0022-generate-parentheses](https://github.com/iammadhu123/LEETCODE/tree/main/0022-generate-parentheses/) | Medium |
 | [0045-jump-game-ii](https://github.com/iammadhu123/LEETCODE/tree/main/0045-jump-game-ii/) | Medium |
 | [0053-maximum-subarray](https://github.com/iammadhu123/LEETCODE/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/iammadhu123/LEETCODE/tree/main/0055-jump-game/) | Medium |
@@ -93,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0022-generate-parentheses](https://github.com/iammadhu123/LEETCODE/tree/main/0022-generate-parentheses/) | Medium |
 | [0046-permutations](https://github.com/iammadhu123/LEETCODE/tree/master/0046-permutations) |
 ## Math
 | Problem Name | Difficulty |
@@ -255,6 +258,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/iammadhu123/LEETCODE/tree/main/0020-valid-parentheses/) | Easy |
+| [0022-generate-parentheses](https://github.com/iammadhu123/LEETCODE/tree/main/0022-generate-parentheses/) | Medium |
 | [0678-valid-parenthesis-string](https://github.com/iammadhu123/LEETCODE/tree/main/0678-valid-parenthesis-string/) | Medium |
 ## Newton's Method
 | Problem Name | Difficulty |
