@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0057-insert-interval](https://github.com/iammadhu123/LEETCODE/tree/main/0057-insert-interval/) | Medium |
 | [0073-set-matrix-zeroes](https://github.com/iammadhu123/LEETCODE/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/iammadhu123/LEETCODE/tree/master/0075-sort-colors) |
+| [0078-subsets](https://github.com/iammadhu123/LEETCODE/tree/main/0078-subsets/) | Medium |
 | [0088-merge-sorted-array](https://github.com/iammadhu123/LEETCODE/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/iammadhu123/LEETCODE/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/iammadhu123/LEETCODE/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -97,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0022-generate-parentheses](https://github.com/iammadhu123/LEETCODE/tree/main/0022-generate-parentheses/) | Medium |
 | [0046-permutations](https://github.com/iammadhu123/LEETCODE/tree/master/0046-permutations) |
+| [0078-subsets](https://github.com/iammadhu123/LEETCODE/tree/main/0078-subsets/) | Medium |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -113,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0078-subsets](https://github.com/iammadhu123/LEETCODE/tree/main/0078-subsets/) | Medium |
 | [0287-find-the-duplicate-number](https://github.com/iammadhu123/LEETCODE/tree/master/0287-find-the-duplicate-number) |
 ## Pigeonhole Principle
 | Problem Name | Difficulty |
