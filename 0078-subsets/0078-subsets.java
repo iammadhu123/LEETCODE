@@ -8,12 +8,12 @@ class Solution {
         return result;
     }
 
-    public List<List<Integer>> findSubsets(List<List<Integer>> result, List<Integer> current, int[] nums, int index) {
+    public void findSubsets(List<List<Integer>> result, List<Integer> current, int[] nums, int index) {
 
         //base case
         if(index == nums.length) {
             result.add(new ArrayList<>(current));
-            return result;
+            return;
         }
 
         //take
@@ -25,7 +25,5 @@ class Solution {
 
         //not take
         findSubsets(result, current, nums, index+1);
-
-        return result;
     }
 }
