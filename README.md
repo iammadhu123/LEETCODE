@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/iammadhu123/LEETCODE/tree/master/0001-two-sum) |
 | [0031-next-permutation](https://github.com/iammadhu123/LEETCODE/tree/master/0031-next-permutation) |
 | [0039-combination-sum](https://github.com/iammadhu123/LEETCODE/tree/main/0039-combination-sum/) | Medium |
+| [0040-combination-sum-ii](https://github.com/iammadhu123/LEETCODE/tree/main/0040-combination-sum-ii/) | Medium |
 | [0045-jump-game-ii](https://github.com/iammadhu123/LEETCODE/tree/main/0045-jump-game-ii/) | Medium |
 | [0046-permutations](https://github.com/iammadhu123/LEETCODE/tree/master/0046-permutations) |
 | [0048-rotate-image](https://github.com/iammadhu123/LEETCODE/tree/master/0048-rotate-image) |
@@ -100,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0022-generate-parentheses](https://github.com/iammadhu123/LEETCODE/tree/main/0022-generate-parentheses/) | Medium |
 | [0039-combination-sum](https://github.com/iammadhu123/LEETCODE/tree/main/0039-combination-sum/) | Medium |
+| [0040-combination-sum-ii](https://github.com/iammadhu123/LEETCODE/tree/main/0040-combination-sum-ii/) | Medium |
 | [0046-permutations](https://github.com/iammadhu123/LEETCODE/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/iammadhu123/LEETCODE/tree/main/0078-subsets/) | Medium |
 | [0090-subsets-ii](https://github.com/iammadhu123/LEETCODE/tree/main/0090-subsets-ii/) | Medium |
