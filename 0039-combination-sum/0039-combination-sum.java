@@ -1,35 +1,35 @@
 class Solution {
     public List<List<Integer>> combinationSum(int[] candidates, int target) {
-        List<List<Integer>> result = new ArrayList<>();
+        List<List<Integer>> res = new ArrayList<>();
+        List<Integer> curr = new ArrayList<>();
 
-        backtrack(candidates, target, 0, new ArrayList<>(), result);
+        solve(res, candidates, target, curr, 0);
 
-        return result;
+        return res;
     }
 
-    private void backtrack(int[] candidates, int target, int index,
-                           List<Integer> current,
-                           List<List<Integer>> result) {
-
+    public void solve(List<List<Integer>> res, int[] candidates, int target, List<Integer> curr, int idx) {
         if (target == 0) {
-            result.add(new ArrayList<>(current));
+            res.add(new ArrayList<>(curr));
             return;
         }
 
-        if (target < 0 || index == candidates.length) {
+        // No candidates left
+        if (idx == candidates.length) {
             return;
         }
 
-        // Include current element
-        current.add(candidates[index]);
+        //take
+        if (candidates[idx] <= target) {
+            curr.add(candidates[idx]);
 
-        backtrack(candidates, target - candidates[index],
-                  index, current, result);
+            solve(res, candidates, target - candidates[idx], curr, idx);
 
-        // Backtrack
-        current.remove(current.size() - 1);
+            //backtrack
+            curr.remove(curr.size() - 1);
+        }
 
-        // Exclude current element
-        backtrack(candidates, target, index + 1, current, result);
+        //not take
+        solve(res, candidates, target, curr, idx + 1);
     }
 }
