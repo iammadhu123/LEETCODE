@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0118-pascals-triangle](https://github.com/iammadhu123/LEETCODE/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/iammadhu123/LEETCODE/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0135-candy](https://github.com/iammadhu123/LEETCODE/tree/main/0135-candy/) | Hard |
+| [0216-combination-sum-iii](https://github.com/iammadhu123/LEETCODE/tree/main/0216-combination-sum-iii/) | Medium |
 | [0239-sliding-window-maximum](https://github.com/iammadhu123/LEETCODE/tree/master/0239-sliding-window-maximum) |
 | [0287-find-the-duplicate-number](https://github.com/iammadhu123/LEETCODE/tree/master/0287-find-the-duplicate-number) |
 | [0300-longest-increasing-subsequence](https://github.com/iammadhu123/LEETCODE/tree/master/0300-longest-increasing-subsequence) |
@@ -105,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0046-permutations](https://github.com/iammadhu123/LEETCODE/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/iammadhu123/LEETCODE/tree/main/0078-subsets/) | Medium |
 | [0090-subsets-ii](https://github.com/iammadhu123/LEETCODE/tree/main/0090-subsets-ii/) | Medium |
+| [0216-combination-sum-iii](https://github.com/iammadhu123/LEETCODE/tree/main/0216-combination-sum-iii/) | Medium |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
