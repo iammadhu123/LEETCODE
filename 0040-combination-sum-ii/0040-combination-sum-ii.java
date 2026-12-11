@@ -17,26 +17,16 @@ class Solution {
             return;
         }
 
-        if (i == candidates.length) {
+        if (i == candidates.length || candidates[i] > target) {
             return;
         }
 
-        
-
         //take
-        if (candidates[i] <= target) {
-            curr.add(candidates[i]);
-            sequence(candidates, target - candidates[i], i + 1, res, curr);
+        curr.add(candidates[i]); 
+        sequence(candidates, target-candidates[i], i+1, res, curr);
 
-            //backtarack
-            curr.remove(curr.size() - 1);
-        }
-
-        // curr.add(candidates[i]); 
-        // sequence(candidates, target-candidates[i], i+1, res, curr);
-
-        // //backtarack
-        // curr.remove(curr.size()-1);
+        //backtarack
+        curr.remove(curr.size()-1);
 
         //skip duplicate
         int idx = i + 1;
