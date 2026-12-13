@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/iammadhu123/LEETCODE/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/iammadhu123/LEETCODE/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/iammadhu123/LEETCODE/tree/main/0078-subsets/) | Medium |
+| [0079-word-search](https://github.com/iammadhu123/LEETCODE/tree/main/0079-word-search/) | Medium |
 | [0088-merge-sorted-array](https://github.com/iammadhu123/LEETCODE/tree/master/0088-merge-sorted-array) |
 | [0090-subsets-ii](https://github.com/iammadhu123/LEETCODE/tree/main/0090-subsets-ii/) | Medium |
 | [0118-pascals-triangle](https://github.com/iammadhu123/LEETCODE/tree/master/0118-pascals-triangle) |
@@ -51,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/iammadhu123/LEETCODE/tree/main/0020-valid-parentheses/) | Easy |
 | [0022-generate-parentheses](https://github.com/iammadhu123/LEETCODE/tree/main/0022-generate-parentheses/) | Medium |
 | [0049-group-anagrams](https://github.com/iammadhu123/LEETCODE/tree/master/0049-group-anagrams) |
+| [0079-word-search](https://github.com/iammadhu123/LEETCODE/tree/main/0079-word-search/) | Medium |
 | [0131-palindrome-partitioning](https://github.com/iammadhu123/LEETCODE/tree/main/0131-palindrome-partitioning/) | Medium |
 | [0678-valid-parenthesis-string](https://github.com/iammadhu123/LEETCODE/tree/main/0678-valid-parenthesis-string/) | Medium |
 ## Sorting
@@ -69,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0048-rotate-image](https://github.com/iammadhu123/LEETCODE/tree/master/0048-rotate-image) |
 | [0073-set-matrix-zeroes](https://github.com/iammadhu123/LEETCODE/tree/master/0073-set-matrix-zeroes) |
+| [0079-word-search](https://github.com/iammadhu123/LEETCODE/tree/main/0079-word-search/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -110,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0040-combination-sum-ii](https://github.com/iammadhu123/LEETCODE/tree/main/0040-combination-sum-ii/) | Medium |
 | [0046-permutations](https://github.com/iammadhu123/LEETCODE/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/iammadhu123/LEETCODE/tree/main/0078-subsets/) | Medium |
+| [0079-word-search](https://github.com/iammadhu123/LEETCODE/tree/main/0079-word-search/) | Medium |
 | [0090-subsets-ii](https://github.com/iammadhu123/LEETCODE/tree/main/0090-subsets-ii/) | Medium |
 | [0131-palindrome-partitioning](https://github.com/iammadhu123/LEETCODE/tree/main/0131-palindrome-partitioning/) | Medium |
 | [0216-combination-sum-iii](https://github.com/iammadhu123/LEETCODE/tree/main/0216-combination-sum-iii/) | Medium |
@@ -214,6 +218,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0079-word-search](https://github.com/iammadhu123/LEETCODE/tree/main/0079-word-search/) | Medium |
 | [0094-binary-tree-inorder-traversal](https://github.com/iammadhu123/LEETCODE/tree/master/0094-binary-tree-inorder-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/iammadhu123/LEETCODE/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0144-binary-tree-preorder-traversal](https://github.com/iammadhu123/LEETCODE/tree/master/0144-binary-tree-preorder-traversal) |
