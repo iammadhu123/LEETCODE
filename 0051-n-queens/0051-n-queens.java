@@ -4,12 +4,12 @@ class Solution {
         List<String> board = new ArrayList<>();
 
         //empty board
-        for(int i = 0; i<n; i++) {
-            StringBuilder row = new StringBuilder();
-            for(int j = 0; j<n; j++) {
-                row.append('.');
+        for (int i = 0; i < n; i++) {
+            StringBuilder col = new StringBuilder(); //""
+            for (int j = 0; j < n; j++) {
+                col.append('.');
             }
-            board.add(row.toString());
+            board.add(col.toString());
         }
 
         nQueens(res, board, 0, n);
@@ -17,43 +17,42 @@ class Solution {
         return res;
     }
 
-    public void nQueens(List<List<String>> res, List<String> board, int row, int n) {
-        if(row == n) {
+    public void nQueens(List<List<String>> res, List<String> board, int col, int n) {
+
+        if(col == n) {
             res.add(new ArrayList<>(board));
             return;
         }
-
-        for(int j = 0; j<n; j++) {
-            if(isSafe(board, row, j, n)) {
-                char[] arr = board.get(row).toCharArray();
-                arr[j] = 'Q';
-                board.set(row, new String(arr));
-                
-                nQueens(res, board, row+1, n);
-
-                arr[j] = '.';
-                board.set(row, new String(arr));
+        
+        for (int i = 0; i < n; i++) {
+            if (isSafe(board, i, col, n)) {
+                char[] arr = board.get(i).toCharArray();
+                arr[col] = 'Q';
+                board.set(i, new String(arr)); 
+                nQueens(res, board, col+1, n);
+                arr[col] = '.';
+                board.set(i, new String(arr));
             }
         }
     }
 
-    public boolean isSafe(List<String> board, int row, int col, int n) {
-        for(int i = 0; i<row; i++) {
-            if(board.get(i).charAt(col) == 'Q') {
+    public boolean isSafe(List<String> board, int r, int c, int n) {
+        //left-up diagonal
+        for (int i = r - 1, j = c - 1; i >= 0 && j >= 0; i--, j--) {
+            if (board.get(i).charAt(j) == 'Q') {
                 return false;
             }
         }
 
-        //left diagonal
-        for(int i = row-1, j = col-1; i>=0 && j>=0; i--, j--) {
-            if(board.get(i).charAt(j) == 'Q') {
+        //bottom-left diag
+        for (int i = r+1, j = c - 1; i < n && j >= 0; i++, j--) {
+            if (board.get(i).charAt(j) == 'Q') {
                 return false;
             }
         }
 
-        //right diagonal
-        for(int i = row-1, j = col+1; i>=0 && j<n; i--, j++) {
-            if(board.get(i).charAt(j) == 'Q') {
+        for (int j = c - 1; j >= 0; j--) {
+            if (board.get(r).charAt(j) == 'Q') {
                 return false;
             }
         }
